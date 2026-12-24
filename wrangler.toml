@@ -8,3 +8,6 @@ routes = [{ pattern = "edgetunnel.www0801.ccwu.cc", custom_domain = true }]
 [[kv_namespaces]]
 binding = "KV"
 id = "f28e4529db0e45b4b6558fc366e0a7fb"
+
+[observability]
+enabled = true
