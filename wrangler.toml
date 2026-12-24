@@ -1,8 +1,10 @@
-name = "v20251104"
+name = "edgetunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
+workers_dev = true
+routes = [{ pattern = "edgetunnel.www0801.ccwu.cc", custom_domain = true }]
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[[kv_namespaces]]
+binding = "KV"
+id = "f28e4529db0e45b4b6558fc366e0a7fb"
